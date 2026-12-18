@@ -1,0 +1,29 @@
+pandas>=2.0.0
+numpy>=1.24.0
+
+
+osmnx>=1.6.0
+networkx>=3.1
+folium>=0.14.0              # Interactive map visualization
+geopy>=2.3.0                # Geocoding & distance calculations
+
+
+scikit-learn>=1.3.0         # For clustering, preprocessing
+
+
+gymnasium>=0.29.0           # RL environment (newer version of gym)
+stable-baselines3>=2.1.0    # PPO implementation
+torch>=2.0.0                # PyTorch (required by stable-baselines3)
+
+
+matplotlib>=3.7.0           # Plotting graphs
+seaborn>=0.12.0             # Statistical visualizations
+plotly>=5.15.0              # Interactive charts
+
+
+pyyaml>=6.0                 # YAML config file support
+tqdm>=4.65.0                # Progress bars
+python-dotenv>=1.0.0        # Environment variables
+
+jupyterlab>=4.0.0
+ipykernel>=6.25.0
